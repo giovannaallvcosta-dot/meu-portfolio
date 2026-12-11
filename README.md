@@ -1,19 +1,46 @@
-# Portfólio — Giovanna Alves
 
-Site estático feito com HTML, CSS e JavaScript, preparado para publicação no GitHub Pages.
+# Giovanna Alves | Portfólio
 
-## Arquivos
-- `index.html`: estrutura e conteúdo.
+Portfólio pessoal desenvolvido para apresentar minha trajetória acadêmica, conhecimentos técnicos e projetos na área de tecnologia.
+
+Atualmente, sou estudante de **Análise e Desenvolvimento de Sistemas na FIAP**, no 4º semestre, com previsão de conclusão em 2027. Estou em busca de oportunidades de estágio para aplicar meus conhecimentos, desenvolver novas habilidades e adquirir experiência profissional na área de tecnologia.
+
+## Sobre o projeto
+
+Este portfólio foi desenvolvido com o objetivo de construir minha presença profissional na área de desenvolvimento de software, reunindo minha apresentação pessoal, tecnologias em aprendizado, projetos acadêmicos e informações de contato.
+
+## Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- Google Fonts
+
+## Projetos
+
+### JOVI Smart Shot
+Projeto acadêmico desenvolvido em equipe, com participação na construção da interface utilizando HTML e CSS e colaboração na primeira versão do JavaScript.
+
+### FlowerBank
+Projeto acadêmico individual voltado à criação de uma interface para uma fintech, utilizando HTML, CSS e Tailwind CSS. Atualmente em desenvolvimento.
+
+## Estrutura do projeto
+
+- `index.html`: estrutura e conteúdo do site.
 - `style.css`: identidade visual e responsividade.
-- `script.js`: menu mobile.
+- `script.js`: funcionalidades e menu mobile.
+- `README.md`: documentação do projeto.
 
-## Antes de publicar
-1. Confira se o e-mail de contato está correto.
-2. Substitua os links genéricos de GitHub e LinkedIn pelos seus perfis reais.
-3. Inclua apenas projetos que você realmente desenvolveu e consegue explicar.
-4. Revise o texto de disponibilidade para estágio conforme sua situação.
+## Publicação
 
-## Publicar no GitHub Pages
-Envie os três arquivos do site para a raiz do repositório que publica seu portfólio. No GitHub, abra **Settings → Pages** e confira se a publicação está configurada para a branch e pasta corretas. O arquivo `index.html` deve ficar na raiz da pasta publicada.
+O portfólio será disponibilizado por meio do GitHub Pages.
 
-A documentação oficial: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+## Contato
+
+- **GitHub:** [giovannaallvcosta-dot](https://github.com/giovannaallvcosta-dot)
+- **LinkedIn:** [Giovanna Alves](https://www.linkedin.com/in/giovanna-alves-da-costa-santos-a70445317/)
+- **E-mail:** giovannaallvcosta@gmail.com
+
+---
+
+Desenvolvido por **Giovanna Alves**.
