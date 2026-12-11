@@ -33,7 +33,7 @@ Projeto acadêmico individual voltado à criação de uma interface para uma fin
 
 ## Publicação
 
-O portfólio será disponibilizado por meio do GitHub Pages.
+O portfólio está publicado por meio do GitHub Pages.
 
 ## Contato
 
